@@ -1,0 +1,6 @@
+#+TITLE:  run-the-interpreter-in-emacs
+#+AUTHOR: 謝宇恆 / XIE Yuheng
+#+EMAIL:  xyheme@gmail.com
+
+* cicada-nymph-mode
+  https://github.com/the-little-language-designer/cicada-nymph-mode
